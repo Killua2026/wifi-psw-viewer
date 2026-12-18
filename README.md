@@ -6,7 +6,7 @@ A Windows desktop app for viewing saved Wi-Fi network names and passwords. It us
 
 - Retrieves saved Wi-Fi profiles and their passwords.
 - Loads profiles in the background so the window stays responsive, and shows the retrieval time when loading finishes.
-- Flashes the retrieval status and shows an indeterminate indicator until the profile count is known, then displays progress as a percentage.
+- Flashes the retrieval status and shows an indeterminate indicator until the profile count is known, then displays progress as a percentage. The progress indicator briefly shows 100% after loading, then hides until the next refresh.
 - Masks passwords by default, with a per-profile **Show**/**Hide** control.
 - Searches network names and passwords as you type.
 - Copies a selected password with the **Copy Password** button or by double-clicking its row.
@@ -17,7 +17,7 @@ A Windows desktop app for viewing saved Wi-Fi network names and passwords. It us
 
 You can run the app without installing Python:
 
-1. Go to the [Releases](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest) page.
+1. Go to the [Releases](https://github.com/Killua2026/wifi-psw-viewer/releases) page.
 2. Under **Assets**, download `wifi_psw_viewer.exe`.
 3. Double-click the file to launch it. (If passwords are hidden for some profiles, right-click the file and choose **Run as administrator**.)
 

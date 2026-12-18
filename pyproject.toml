@@ -1,7 +1,7 @@
 [project]
 name = "wifi-psw-viewer"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Windows desktop app for viewing, searching, copying, and exporting saved Wi-Fi passwords."
 readme = "README.md"
 authors = [
     { name = "I-kay", email = "ifediaso15@gmail.com" }
